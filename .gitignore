@@ -1,2 +1,5 @@
 .DS_Store
 *.pdf
+.direnv/
+.pre-commit-config.yaml
+
